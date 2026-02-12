@@ -1,0 +1,35 @@
+
+        a{
+          margin-left:20;
+        }
+        a{
+          text-align:right;
+        }
+        
+    
+          .one{
+            color:purple;
+          }
+          .navigation{
+            display:flex;
+          }
+          .second{
+            float:left
+          }
+          .class{
+            display:flex;
+          }
+          .math{
+            display:flex;
+          }
+          .deep{
+            display:flex;
+          }
+          .head{
+            background-color:rgb(168, 177, 195);
+          }
+          .mom{
+            background-color: red;
+            color: black;
+          }
+          
